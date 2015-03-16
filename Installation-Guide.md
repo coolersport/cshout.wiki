@@ -1,4 +1,4 @@
-#CShout :: Copyright & Installation
+CShout :: Copyright & Installation
 
 ## Step 0: Copyright
 

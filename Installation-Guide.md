@@ -70,5 +70,5 @@ The data file (cshout.txt) must be present in the cshout folder and has write pe
 
 Hope you enjoy this shoutbox and thank you for supporting it. All suggestions and comments are very appreciated.
 
-Cheers,
-Tien Tran 
+Cheers,  
+Tien Tran

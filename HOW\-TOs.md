@@ -1,5 +1,3 @@
-#HOW-TOs
-
 Everything you would like to do with CShout is answered here.
 
 ### How to change some configuration?
